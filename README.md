@@ -4,3 +4,5 @@ Kelompok-2
 - Ensi Pratama (07352411111) Backend & Database Developer
 - Cheysi A Dengo (07352411187) Mobile Frontend Developer
 - Sri Meliyana (07352411034) UI/UX Designer
+
+Link : https://drive.google.com/drive/folders/1dAH7dPVyUB8gfR-nyOPYfUyhW0AqX8fC?usp=sharing
