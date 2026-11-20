@@ -1,0 +1,1 @@
+# Asset catalog\n\nConcert photos supplied by the user are stored in `assets/images/`. Use them as event imagery after confirming organizer rights and event-specific relevance.\n
