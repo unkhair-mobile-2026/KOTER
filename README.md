@@ -1,19 +1,3 @@
-# KELOMPOK 2 - KOTER
-#NAMA NAMA KELOMPOK 
-1. Muh Jasmin (07352411172 Role : Project Coordinator / System Analyst
-2. Ensi Pratama (07352411111) Role : Backend & Data Base Developer
-3. Cheysi A Dengo (07352411187) Role : Mobile Frontend Developer
-4. Sri Meliyana (07352411034) Role : UI/UX Designers
-
-
-
-
-
-
-
-
-
-
 # KOTER — Konser Ternate
 
 Aplikasi Flutter/Dart untuk event, pembelian tiket konser, dan pengelolaan event di Kota Ternate.
